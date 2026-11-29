@@ -36,6 +36,7 @@ nav:
           - Networking:
               - Networking Commands: notes/networking/commands.md
           - AWS:
+              - SAA-C03 Exam Overview: notes/aws/saa-c03-exam-domains-overview.md
               - Compute: notes/aws/compute-services.md
               - Storage: notes/aws/storage-services.md
               - Networking: notes/aws/network-services.md

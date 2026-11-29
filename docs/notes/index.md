@@ -16,6 +16,7 @@ Cheat sheets and study notes, grouped by subject. They're written for quick revi
 
 ## AWS
 
+- [SAA-C03 exam domains overview](aws/saa-c03-exam-domains-overview.md): the whole Solutions Architect Associate exam on one page, domain by domain, with decision tables. Start here.
 - [Compute services](aws/compute-services.md): EC2, Elastic Beanstalk, Lightsail, ECS, EKS, ECR, App Runner, Batch, Lambda, SAM, Amplify and hybrid options such as Outposts.
 - [Storage services](aws/storage-services.md): EBS, instance store, EFS, FSx, S3 storage classes, versioning and access points, AWS Backup and Storage Gateway.
 - [Network services](aws/network-services.md): VPC, subnets, routing, NAT, security groups and NACLs, load balancers, VPN, Direct Connect, Transit Gateway, PrivateLink, CloudFront and Route 53.
