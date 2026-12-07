@@ -1,0 +1,4 @@
+vpc_id=$(aws ec2 describe-vpcs --filters "Name=tag:Name,Values=kloudswift-vpc" --query "Vpcs[0].VpcId" --output text --region us-east-1) && \
+security_group_id=$(aws ec2 create-security-group --group-name kloudswift-sg --description "KloudSwift Security Group" --vpc-id $vpc_id --query "GroupId" --output text --region us-east-1) && \
+aws ec2 authorize-security-group-ingress --group-id $security_group_id --protocol tcp --port 22 --cidr 0.0.0.0/0 --region us-east-1 && \
+aws ec2 authorize-security-group-ingress --group-id $security_group_id --protocol tcp --port 80 --cidr 0.0.0.0/0 --region us-east-1

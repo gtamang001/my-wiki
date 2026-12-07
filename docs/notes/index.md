@@ -8,6 +8,7 @@ Cheat sheets and study notes, grouped by subject. They're written for quick revi
 
 ## Kubernetes
 
+- [Journey of a network packet](../blog/posts/2026-12-07-kubernetes-packet-journey.md) (blog post): follow a packet from a Pod to the internet and back, through Services, Ingress and network policies, with commands to observe and debug each step.
 - [Operational checklist](kubernetes/operational-checklist.md): read-only `kubectl` checks for workloads, services, policy and cluster health.
 
 ## Networking
