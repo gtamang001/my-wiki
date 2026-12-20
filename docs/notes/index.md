@@ -17,6 +17,8 @@ Cheat sheets and study notes, grouped by subject. They're written for quick revi
 
 ## AWS
 
+Want to see these in practice? The [AWS hands-on labs](../labs/index.md#aws-saa-c03) walk through S3 Access Points, API Gateway, Auto Scaling, CloudFront and Global Accelerator.
+
 - [SAA-C03 exam domains overview](aws/saa-c03-exam-domains-overview.md): the whole Solutions Architect Associate exam on one page, domain by domain, with decision tables. Start here.
 - [Zing cheat sheet](aws/zing-cheatsheet.md): a quick-lookup directory of the under-the-radar services, each with a one-to-five-word reminder of what it's for.
 - [Compute services](aws/compute-services.md): EC2, Elastic Beanstalk, Lightsail, ECS, EKS, ECR, App Runner, Batch, Lambda, SAM, Amplify and hybrid options such as Outposts.

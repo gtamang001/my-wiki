@@ -29,6 +29,12 @@ nav:
           - Cilium Policy Lab: labs/cilium-policy.md
           - Istio Ambient Egress: labs/ambient-egress.md
           - EKS Networking & Storage: labs/eks-networking-storage.md
+          - AWS (SAA-C03):
+              - "01 · S3 Access Points": labs/aws/s3-access-points.md
+              - "02 · API Gateway": labs/aws/api-gateway.md
+              - "03 · EC2 Auto Scaling": labs/aws/ec2-auto-scaling.md
+              - "04 · CloudFront": labs/aws/cloudfront.md
+              - "05 · Global Accelerator": labs/aws/global-accelerator.md
       - Notes:
           - notes/index.md
           - Kubernetes:
