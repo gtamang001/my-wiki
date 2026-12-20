@@ -1,5 +1,5 @@
 ---
-description: Ganga Tamang — Senior Software Engineer. Case studies, troubleshooting runbooks, labs and learning notes on Kubernetes, GitOps, DevSecOps and cloud.
+description: Ganga Tamang — Senior Software Engineer covering DevOps, Kubernetes, SRE, GitOps and cloud. Case studies, troubleshooting runbooks, labs and learning notes.
 hide:
   - navigation
   - toc
@@ -9,9 +9,11 @@ hide:
 
 # Hi, I'm Ganga :wave:
 
-**Senior Software Engineer · DevOps · Kubernetes · GitOps · DevSecOps . Cloud**
+**Senior Software Engineer · DevOps · Kubernetes · SRE · GitOps · Cloud**
 
-Life is a journey between 1 and 0: birth makes you a 1, and the rest is figuring out what to do with it until death makes it 0. Strangely my work life has been revolving around the magical world of 0s and 1s when it comes to it for more than a decade now. During this time, I have come to understand that, jotting down things, keeping backups of of what you learned does help you in long run in this field. This wiki is just that, I want to come back to it when I need to refer something, whether for nostalgia or finding ansers to something I have already dealt with and forgotten. If you have stumbled onto it then, thank you for taking your time to read through it and hope it was worth it.
+Life is a journey between 1 and 0: birth makes you a 1, and the rest is figuring out what to do with it before death makes it a 0. Fittingly, my work life has revolved around 0s and 1s for more than a decade now.
+
+Along the way I've learned that writing things down pays off in the long run. This wiki is exactly that: a place I come back to when I need to look something up, whether out of nostalgia or to find the answer to a problem I've already solved once and forgotten. If you've stumbled onto it, thanks for stopping by. I hope you find something useful.
 
 [About me](about.md){ .md-button .md-button--primary }
 [Resume](resume.md){ .md-button }
