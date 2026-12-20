@@ -1,5 +1,5 @@
 ---
-description: Ganga Tamang — Senior Platform Engineer. Case studies, troubleshooting runbooks, labs and learning notes on Kubernetes, GitOps, DevSecOps and cloud.
+description: Ganga Tamang — Senior Software Engineer. Case studies, troubleshooting runbooks, labs and learning notes on Kubernetes, GitOps, DevSecOps and cloud.
 hide:
   - navigation
   - toc
@@ -9,11 +9,9 @@ hide:
 
 # Hi, I'm Ganga :wave:
 
-**Senior Platform Engineer · DevOps · Kubernetes · GitOps · DevSecOps**
+**Senior Software Engineer · DevOps · Kubernetes · GitOps · DevSecOps . Cloud**
 
-Life is a journey between 1 and 0: birth makes you a 1, and the rest is figuring out what to do with it. I've spent 10+ years living in binary, building the platforms that let application teams ship without holding their breath, and long enough to know that writing things down helps future-me and, hopefully, you too :laughing:
-
-This site is part portfolio and part engineering notebook. So far I've explored the kingdoms of software development, DevOps, Kubernetes, GitOps and DevSecOps. I believe in "learn how to learn", so there are a few more kingdoms on my list. Make yourself at home.
+Life is a journey between 1 and 0: birth makes you a 1, and the rest is figuring out what to do with it until death makes it 0. Strangely my work life has been revolving around the magical world of 0s and 1s when it comes to it for more than a decade now. During this time, I have come to understand that, jotting down things, keeping backups of of what you learned does help you in long run in this field. This wiki is just that, I want to come back to it when I need to refer something, whether for nostalgia or finding ansers to something I have already dealt with and forgotten. If you have stumbled onto it then, thank you for taking your time to read through it and hope it was worth it.
 
 [About me](about.md){ .md-button .md-button--primary }
 [Resume](resume.md){ .md-button }
