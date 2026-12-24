@@ -25,9 +25,104 @@
 }
 
 /* Resume page */
-.resume-header {
-  margin-top: -0.5em;
-  margin-bottom: 1.5em;
+.resume-hero {
+  margin: -0.4em 0 1.2em;
+  padding: 1.1em 1.3em;
+  border-radius: 0.6rem;
+  border-left: 0.3rem solid var(--md-accent-fg-color);
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--md-primary-fg-color) 12%, transparent),
+    color-mix(in srgb, var(--md-accent-fg-color) 8%, transparent));
+}
+
+.md-typeset .resume-hero__title {
+  margin: 0 0 0.4em;
+  font-size: 1.15em;
+  font-weight: 700;
+  color: var(--md-primary-fg-color);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .resume-hero__title {
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset .resume-hero__focus {
+  margin: 0 0 0.6em;
+}
+
+.md-typeset .resume-print {
+  margin-top: 0.4em;
+  font-size: 0.7rem;
+  cursor: pointer;
+}
+
+/* Headline numbers */
+.resume-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr));
+  gap: 0.6rem;
+  margin: 0 0 1.2em;
+}
+
+.resume-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.7em 0.4em;
+  border: 0.05rem solid var(--md-default-fg-color--lightest);
+  border-radius: 0.5rem;
+  text-align: center;
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.resume-stat:hover {
+  transform: translateY(-2px);
+  border-color: var(--md-accent-fg-color);
+  box-shadow: var(--md-shadow-z2);
+}
+
+.resume-stat__num {
+  font-size: 1.6em;
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--md-primary-fg-color);
+}
+
+[data-md-color-scheme="slate"] .resume-stat__num {
+  color: var(--md-accent-fg-color);
+}
+
+.resume-stat__label {
+  font-size: 0.72em;
+  color: var(--md-default-fg-color--light);
+}
+
+/* Skill chips */
+.md-typeset .chip {
+  display: inline-block;
+  margin: 0.15em 0.1em;
+  padding: 0.1em 0.6em;
+  border-radius: 1em;
+  font-size: 0.72rem;
+  line-height: 1.6;
+  white-space: nowrap;
+  background: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .chip--accent {
+  font-weight: 600;
+  background: var(--md-primary-fg-color);
+  color: var(--md-primary-bg-color);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .chip {
+  background: color-mix(in srgb, var(--md-accent-fg-color) 14%, transparent);
+}
+
+[data-md-color-scheme="slate"] .md-typeset .chip--accent {
+  background: var(--md-accent-fg-color);
+  color: var(--md-default-bg-color);
 }
 
 .md-typeset .resume-meta {
@@ -35,10 +130,60 @@
   color: var(--md-default-fg-color--light);
 }
 
+.md-typeset .resume-dates {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+/* Experience timeline */
+.md-typeset .timeline {
+  position: relative;
+  margin-left: 0.5rem;
+  padding-left: 1.6rem;
+  border-left: 0.15rem solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .timeline-item {
+  position: relative;
+  margin-bottom: 1.6em;
+}
+
+.md-typeset .timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -2.12rem;
+  top: 0.35em;
+  width: 0.8rem;
+  height: 0.8rem;
+  border-radius: 50%;
+  background: var(--md-default-bg-color);
+  border: 0.15rem solid var(--md-primary-fg-color);
+}
+
+.md-typeset .timeline-item--current::before {
+  background: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 0 0 0.3rem color-mix(in srgb, var(--md-accent-fg-color) 25%, transparent);
+}
+
+.md-typeset .timeline-item h3 {
+  margin-top: 0;
+}
+
 /* Clean printout of any page (e.g. Print → Save as PDF on the resume) */
 @media print {
   .md-header, .md-tabs, .md-sidebar, .md-footer, .md-source-file,
-  .md-content__button, .headerlink, details {
+  .md-content__button, .headerlink, details, .resume-print {
     display: none !important;
   }
+
+  /* Show every tab's content, without the tab labels */
+  .md-typeset .tabbed-labels { display: none !important; }
+  .md-typeset .tabbed-set > .tabbed-content > .tabbed-block { display: block !important; }
+
+  .md-typeset .timeline-item, .md-typeset .grid.cards > ul > li {
+    break-inside: avoid;
+  }
+
+  .resume-stat:hover { transform: none; box-shadow: none; }
 }

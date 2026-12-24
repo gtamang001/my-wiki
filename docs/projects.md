@@ -8,24 +8,21 @@ This is where my side projects live. Everything here is built independently, in 
 
 ## Featured projects
 
-<!-- Copy one card per finished project into the grid below, then delete this comment.
-
 <div class="grid cards" markdown>
 
--   :material-github:{ .lg .middle } **Project name**
+-   :material-aws:{ .lg .middle } **eks-lab**
 
     ---
 
-    One or two sentences: the problem it solves and what it demonstrates.
+    An Amazon EKS environment built end to end with reusable Terraform modules: VPC, managed node groups, IAM, ECR and S3, plus a containerized Python API deployed with Helm. It also covers ALB Ingress with IP targets, EKS Pod Identity for S3 access, EBS CSI dynamic storage and metrics-based HPA.
 
-    **Stack:** Kubernetes · Argo CD · Terraform
+    **Stack:** Terraform · Amazon EKS · Helm · ALB · EBS CSI · Python
 
-    [:octicons-arrow-right-24: Repository](https://github.com/gtamang001/REPO) · [Write-up](case-studies/PAGE.md)
+    [:octicons-arrow-right-24: Repository](https://github.com/gtamang001/eks-lab) · [EKS networking & storage notes](labs/eks-networking-storage.md)
 
 </div>
--->
 
-*A few projects are in the oven right now. They'll show up here once they're polished and properly tested.* :material-chef-hat:
+*A few more projects are in the oven right now. They'll show up here once they're polished and properly tested.* :material-chef-hat:
 
 ## What you can explore today
 
@@ -38,7 +35,6 @@ This is where my side projects live. Everything here is built independently, in 
 - Reusable GitHub Actions CI workflow example.
 - Argo CD app-of-apps reference lab.
 - Kubernetes networking and policy test harness.
-- Terraform-based EKS practice environment.
 
 !!! note
     These are ideas in progress, not finished repositories (yet!). Links will appear here as each one ships.

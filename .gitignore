@@ -2,3 +2,6 @@
 site/
 __pycache__/
 .DS_Store
+
+# Private resume PDF (contains phone number) — never publish
+/GANGA_TAMANG_RESUME*.pdf
